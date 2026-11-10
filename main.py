@@ -70,3 +70,12 @@ print(df_breast["diagnosis"].value_counts())
 
 print("\nAVERAGE PER CATEGORY :")
 print(df_breast.groupby("diagnosis").mean(numeric_only=True))
+
+plt.figure(figsize=(10, 6))
+
+sns.histplot(data=df_breast, x="mean radius", bins=30, kde=True)
+
+plt.title("Distribution of Average Tumors")
+plt.xlabel("Average Tumors")
+plt.ylabel("Frequency")
+plt.show()
