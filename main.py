@@ -60,3 +60,13 @@ print(df_breast.min(numeric_only=True))
 
 print("\n Maximum :")
 print(df_breast.max(numeric_only=True))
+
+df_breast["diagnosis"]=breast_cancer.target_names[
+    breast_cancer.target
+]
+
+print("\nNUMBER OF TUMORS PER CATEGORY :")
+print(df_breast["diagnosis"].value_counts())
+
+print("\nAVERAGE PER CATEGORY :")
+print(df_breast.groupby("diagnosis").mean(numeric_only=True))
