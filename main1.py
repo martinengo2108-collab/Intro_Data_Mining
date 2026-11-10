@@ -60,3 +60,13 @@ print(df_iris.min(numeric_only=True))
 
 print("\n Maximum :")
 print(df_iris.max(numeric_only=True))
+
+df_iris["species"]=iris.target_names[iris.target]
+
+print("\nNumber of flower's species :")
+print(df_iris["species"].value_counts())
+
+print("\n Average per species :")
+print(
+    df_iris.groupby("species").mean(numeric_only=True)
+)
