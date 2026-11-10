@@ -79,3 +79,13 @@ plt.title("Distribution of Average Tumors")
 plt.xlabel("Average Tumors")
 plt.ylabel("Frequency")
 plt.show()
+
+plt.figure(figsize=(9, 6))
+
+sns.boxplot(data=df_breast, x="diagnosis", y="mean radius")
+
+plt.title("Comparing average tumors by diagnosis")
+plt.xlabel("Diagnosis")
+plt.ylabel("Average Tumors  ")
+plt.show()
+
