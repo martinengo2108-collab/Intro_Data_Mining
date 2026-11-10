@@ -36,3 +36,27 @@ print("STATISTICS :")
 print(df_iris.describe())
 print("MISSING VALUES :")
 print(df_iris.isnull().sum())
+
+print("\n IRIS FLOWER DESCRIPTIVE ANALYSIS")
+
+print("\n Average Values :")
+print(df_iris.mean(numeric_only=True))
+
+print("\n Median Values :")
+print(df_iris.median(numeric_only=True))
+
+print("\n Mode :")
+print(df_iris.mode().iloc[0])
+
+print("\nVariance :")
+print(df_iris.var(numeric_only=True))
+
+print("\nStandard deviation :")
+print(df_iris.std(numeric_only=True))
+
+print("\nMinimum :")
+print(df_iris.min(numeric_only=True))
+
+
+print("\n Maximum :")
+print(df_iris.max(numeric_only=True))
