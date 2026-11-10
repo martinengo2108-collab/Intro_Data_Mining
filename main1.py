@@ -70,3 +70,22 @@ print("\n Average per species :")
 print(
     df_iris.groupby("species").mean(numeric_only=True)
 )
+
+plt.figure(figsize=(10, 6))
+
+sns.histplot(data=df_iris, x="petal length (cm)", bins=15, kde=True)
+
+plt.title("Distribution of Petal Length")
+plt.xlabel("Petal Length (cm)")
+plt.ylabel("Frequency")
+plt.show()
+
+plt.figure(figsize=(9, 6))
+
+sns.boxplot(data=df_iris, x="species", y="petal length (cm)")
+
+plt.title(" Petal Length distribution by Species")
+plt.xlabel("Petal's Length (cm)" )
+plt.ylabel("Frequency")
+plt.show()
+
