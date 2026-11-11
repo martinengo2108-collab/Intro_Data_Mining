@@ -71,11 +71,7 @@ print(df_breast.describe())
 ##Pour la variable mean radius , nous avons 569 individus(observations) avec une valeurs moyenne de 14.127 , un ecart type de 3.524, le plus grand rayon moyen est de 28.11 et le plus petit est de 6.981
 # Analyse univariee 
 
-for col in df_breast:
-    sns.histplot(data=df_breast, x=col, bins=30,kde=True)
-    plt.title(f"{col} histogram")
-    plt(figsize=(20,10))
-    plt.show()
+#
 print("\n BREAST CANCER DESCRIPTIVE ANALYSIS")
 
 print("\n Average Values :")
