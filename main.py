@@ -29,7 +29,6 @@ df_breast=pd.DataFrame(
                     )
 df_breast["target"]=breast_cancer.target
 
-print(df_breast.head())
 print("BREAST CANCER INFORMATIONS :")
 print(df_breast.info())
 
